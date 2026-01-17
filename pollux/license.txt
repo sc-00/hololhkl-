@@ -1,0 +1,11 @@
+Model Information:
+* title:	Netherwing Pollux
+* source:	https://sketchfab.com/3d-models/netherwing-pollux-71fde397ef4048a6964f1b155b34e6dc
+* author:	Gamer711 (https://sketchfab.com/gamer711)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Netherwing Pollux" (https://sketchfab.com/3d-models/netherwing-pollux-71fde397ef4048a6964f1b155b34e6dc) by Gamer711 (https://sketchfab.com/gamer711) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
